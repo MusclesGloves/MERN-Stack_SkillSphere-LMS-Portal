@@ -88,26 +88,30 @@ npm install
 
 - Create .env in backend:
 
+```bash
 PORT=5000
 MONGO_URI=<your_mongo_db_uri>
 JWT_SECRET=<your_jwt_secret>
 JWT_EXPIRE=7d
+```
 
 - Create .env in frontend:
 
+```bash
 REACT_APP_API_URL=http://localhost:5000/api
+```
 
-### 🧪 Run the App
+# 🧪 Run the App
 
-# Backend
+### Backend
 cd backend
 npm run dev
 
-# Frontend
+### Frontend
 cd ../frontend
 npm start
 
-### 🧩 Usage
+# 🧩 Usage
 1. Register/login as Admin, Instructor, or Student
 
 2. Admin/Instructors create and manage courses
