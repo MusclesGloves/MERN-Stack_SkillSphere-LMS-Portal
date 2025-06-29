@@ -84,6 +84,17 @@ npm install
 cd ../frontend
 npm install
 ```
+
+## 🌍 MongoDB Cloud Setup (MongoDB Atlas)
+
+1. Go to [https://cloud.mongodb.com](https://cloud.mongodb.com)
+2. Create a cluster (free tier works for development)
+3. Create a database and user with password
+4. Whitelist your IP address (`0.0.0.0/0` for development)
+5. Copy the connection string and replace your local Mongo URI with:
+   MONGO_URI=mongodb+srv://<username>:<password>@cluster0.mongodb.net/<dbname>?retryWrites=true&w=majority
+
+   
 ### ⚙️ Environment Variables
 
 - Create .env in backend:
