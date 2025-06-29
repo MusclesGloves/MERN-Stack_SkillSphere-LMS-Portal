@@ -56,8 +56,8 @@ MERN-Stack_SkillSphere-LMS-Portal/
 - **Backend:** Node.js, Express.js
 - **Database:** MongoDB (with Mongoose)
 - **Auth:** JWT
-- **File Uploads:** Multer / AWS S3
-- **UI Frameworks:** Tailwind / Bootstrap / CSS
+- **File Uploads:** Multer 
+- **UI Frameworks:** Tailwind CSS
 
 ---
 
