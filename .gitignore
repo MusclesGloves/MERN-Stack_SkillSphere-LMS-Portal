@@ -1,0 +1,16 @@
+# Ignore environment files
+.env
+BACKEND/.env
+FRONTEND/.env
+
+# Ignore node_modules
+node_modules/
+FRONTEND/node_modules/
+BACKEND/node_modules/
+
+# Ignore build and logs
+dist/
+build/
+npm-debug.log
+.env.local
+.env.*.local

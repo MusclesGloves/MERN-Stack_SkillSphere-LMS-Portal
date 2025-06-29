@@ -1,0 +1,8 @@
+Button, a{
+    cursor: pointer;
+}
+
+input[type=file] { 
+    cursor: pointer; 
+}
+
