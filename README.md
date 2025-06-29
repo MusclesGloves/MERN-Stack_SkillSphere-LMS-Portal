@@ -93,12 +93,6 @@ MONGO_URI=<your_mongo_db_uri>
 JWT_SECRET=<your_jwt_secret>
 JWT_EXPIRE=7d
 
-# Optional for AWS S3
-AWS_ACCESS_KEY_ID=...
-AWS_SECRET_ACCESS_KEY=...
-AWS_BUCKET_NAME=...
-
-
 - Create .env in frontend:
 
 REACT_APP_API_URL=http://localhost:5000/api
