@@ -119,7 +119,7 @@ REACT_APP_API_URL=http://localhost:5000/api
 
 ---
 
-# 🧪 Run the App
+## 🧪 Run the App
 
 ```bash
 # Start backend
@@ -133,7 +133,7 @@ npm start
 
 ---
 
-# 🧩 Usage
+## 🧩 Usage
 1. Register/login as Admin, Instructor, or Student
 
 2. Admin/Instructors create and manage courses
