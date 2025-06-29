@@ -92,10 +92,11 @@ npm install
 3. Create a database and user with password
 4. Whitelist your IP address (`0.0.0.0/0` for development)
 5. Copy the connection string and replace your local Mongo URI with:
+   ```bash
    MONGO_URI=mongodb+srv://<username>:<password>@cluster0.mongodb.net/<dbname>?retryWrites=true&w=majority
+   ```
 
-   
-### ⚙️ Environment Variables
+## ⚙️ Environment Variables
 
 - Create .env in backend:
 
