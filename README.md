@@ -85,6 +85,8 @@ cd ../frontend
 npm install
 ```
 
+---
+
 ## 🌍 MongoDB Cloud Setup (MongoDB Atlas)
 
 1. Go to [https://cloud.mongodb.com](https://cloud.mongodb.com)
@@ -95,6 +97,8 @@ npm install
    ```bash
    MONGO_URI=mongodb+srv://<username>:<password>@cluster0.mongodb.net/<dbname>?retryWrites=true&w=majority
    ```
+   
+---
 
 ## ⚙️ Environment Variables
 
@@ -113,6 +117,8 @@ JWT_EXPIRE=7d
 REACT_APP_API_URL=http://localhost:5000/api
 ```
 
+---
+
 # 🧪 Run the App
 
 ```bash
@@ -124,6 +130,8 @@ npm run dev
 cd ../frontend
 npm start
 ```
+
+---
 
 # 🧩 Usage
 1. Register/login as Admin, Instructor, or Student
