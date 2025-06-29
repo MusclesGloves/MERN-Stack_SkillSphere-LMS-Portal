@@ -67,7 +67,7 @@ MERN-Stack_SkillSphere-LMS-Portal/
 
 - Node.js v14+
 - MongoDB (local or Atlas)
-- (Optional) AWS S3 credentials if using cloud uploads
+- ReactJS
 
 ### 🔧 Installation
 
