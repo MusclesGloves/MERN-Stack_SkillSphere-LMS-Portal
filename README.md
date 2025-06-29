@@ -114,13 +114,15 @@ REACT_APP_API_URL=http://localhost:5000/api
 
 # 🧪 Run the App
 
-### Backend
+```bash
+# Start backend
 cd backend
 npm run dev
 
-### Frontend
+# Start frontend
 cd ../frontend
 npm start
+```
 
 # 🧩 Usage
 1. Register/login as Admin, Instructor, or Student
