@@ -2,6 +2,10 @@
 
 A course portal built with React, Express, Node.js and MongoDB. Instructors manage courses and lectures. Students find courses and keep track of the lessons they have finished.
 
+![Course search and catalogue with four example courses](docs/preview.png)
+
+*Local preview with sample courses, cover art and instructor names.*
+
 ## How a course works
 
 1. An instructor creates a course, sets its details, uploads lectures and publishes it.
