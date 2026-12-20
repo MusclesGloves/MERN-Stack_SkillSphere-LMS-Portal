@@ -1,145 +1,55 @@
-# ✅ SkillSphere LMS Portal
+# SkillSphere LMS
 
-A full-stack Learning Management System (LMS) built using the **MERN stack** (MongoDB, Express, React, Node.js), designed for managing users, courses, assignments, quizzes, and student progress in an intuitive and scalable way.
+A course portal built with React, Express, Node.js and MongoDB. Instructors manage courses and lectures. Students find courses and keep track of the lessons they have finished.
 
----
+## How a course works
 
-## 🌟 Features
+1. An instructor creates a course, sets its details, uploads lectures and publishes it.
+2. A student searches the catalogue, opens the course and previews the available lessons.
+3. After enrolment, the student can open the course from My Learning and return to it later to check progress.
 
-- 🔐 **Authentication & Roles**
-  - JWT-based authentication
-  - Role-based access: Admin, Instructor, Student
+## Where to look in the code
 
-- 📚 **Course Management**
-  - Add/edit/delete courses, modules, and lessons
-  - Upload video, PDFs, and assignments
+| Task | Implementation |
+| --- | --- |
+| Create courses and manage lectures | [Course controller](BACKEND/controllers/course.controller.js) |
+| Handle checkout and enrolment | [Purchase controller](BACKEND/controllers/coursePurchase.controller.js) |
+| Record progress | [Progress controller](BACKEND/controllers/courseProgress.controller.js) |
+| Display a student's course | [Course progress page](FRONTEND/src/pages/student/CourseProgress.jsx) |
 
-- 🎓 **Student Interaction**
-  - Enroll in courses
-  - Watch lessons, complete quizzes, submit assignments
+The frontend uses React Router and Redux Toolkit Query. The API uses Express and Mongoose. Media uploads use Cloudinary. Checkout uses Stripe.
 
-- 📊 **Progress Tracking**
-  - Monitor completion, quiz scores
-  - Instructor/admin grading and feedback
+## Run locally
 
-- 🛠️ **Admin Dashboard**
-  - User and course management
-  - Real-time metrics and data visibility
+Use a recent Node.js LTS release, npm and a development MongoDB database. Run the API and web app in separate terminals.
 
----
+Create a local `BACKEND/.env` with the following settings. Use your own development credentials and Stripe test keys. Keep the file out of Git.
 
-## 🧱 Project Structure
+```dotenv
+PORT=8080
+MONGO_URI=
+SECRET_KEY=
+CLOUDINARY_CLOUD_NAME=
+CLOUDINARY_API_KEY=
+CLOUDINARY_API_SECRET=
+STRIPE_SECRET_KEY=
+WEBHOOK_ENDPOINT_SECRET=
+```
 
-MERN-Stack_SkillSphere-LMS-Portal/
-├── backend/
-│ ├── controllers/
-│ ├── models/
-│ ├── routes/
-│ ├── middleware/
-│ ├── utils/
-│ └── server.js
-└── frontend/
-├── public/
-└── src/
-├── components/
-├── pages/
-├── redux/ or context/
-├── api/
-└── App.js
+### API
 
-
----
-
-## 🛠️ Tech Stack
-
-- **Frontend:** React.js, React Router, Axios
-- **Backend:** Node.js, Express.js
-- **Database:** MongoDB (with Mongoose)
-- **Auth:** JWT
-- **File Uploads:** Multer 
-- **UI Frameworks:** Tailwind CSS
-
----
-
-## 🚀 Getting Started
-
-### Prerequisites
-
-- Node.js v14+
-- MongoDB (local or Atlas)
-- ReactJS
-
-### 🔧 Installation
-
-```bash
-# Clone the repo
-git clone https://github.com/MusclesGloves/MERN-Stack_SkillSphere-LMS-Portal.git
-cd MERN-Stack_SkillSphere-LMS-Portal
-
-# Install backend dependencies
-cd backend
+```sh
+cd BACKEND
 npm install
-
-# Install frontend dependencies
-cd ../frontend
-npm install
-```
-
----
-
-## 🌍 MongoDB Cloud Setup (MongoDB Atlas)
-
-1. Go to [https://cloud.mongodb.com](https://cloud.mongodb.com)
-2. Create a cluster (free tier works for development)
-3. Create a database and user with password
-4. Whitelist your IP address (`0.0.0.0/0` for development)
-5. Copy the connection string and replace your local Mongo URI with:
-   ```bash
-   MONGO_URI=mongodb+srv://<username>:<password>@cluster0.mongodb.net/<dbname>?retryWrites=true&w=majority
-   ```
-   
----
-
-## ⚙️ Environment Variables
-
-- Create .env in backend:
-
-```bash
-PORT=5000
-MONGO_URI=<your_mongo_db_uri>
-JWT_SECRET=<your_jwt_secret>
-JWT_EXPIRE=7d
-```
-
-- Create .env in frontend:
-
-```bash
-REACT_APP_API_URL=http://localhost:5000/api
-```
-
----
-
-## 🧪 Run the App
-
-```bash
-# Start backend
-cd backend
 npm run dev
-
-# Start frontend
-cd ../frontend
-npm start
 ```
 
----
+### Web app
 
-## 🧩 Usage
-1. Register/login as Admin, Instructor, or Student
+```sh
+cd FRONTEND
+npm install
+npm run dev
+```
 
-2. Admin/Instructors create and manage courses
-
-3. Students enroll in courses and complete lessons, assignments, and quizzes
-
-4. Admins/Instructors review progress and grading
-
-5. Dashboard displays student and system-wide insights
+Open [the local app](http://localhost:5173). The frontend expects the API at `http://localhost:8080/api/v1`. Uploading media and testing checkout require their respective services to be configured.
